@@ -13,8 +13,8 @@ Le immagini complete sono nella pagina **Releases** di questo repository.
 
 | Decoder | File | Come si installa |
 |---|---|---|
-| Dreambox DM820 | `dmhybrid-GCC-16.2-dm820_flash.zip` | Rescue Loader: box spento, tieni premuto il tasto sul frontale e accendi; apri `http://<ip-del-box>/` e carica `dm820/rootfs.tar.bz2` dallo zip |
-| Zgemma Star H2 (sh1) | `fewade-sh1_usb.zip` | Scompatta lo zip in una pennetta FAT32; box spento, pennetta davanti, accendi; quando il display mostra **USB** premi Power sul frontale (**Flash**) |
+| Dreambox DM820 | `fewade-dm820-<data>.zip` | Rescue Loader: box spento, tieni premuto il tasto sul frontale e accendi; apri `http://<ip-del-box>/` e carica `dm820/rootfs.tar.bz2` dallo zip |
+| Zgemma Star H2 (sh1) | `fewade-sh1-<data>_usb.zip` | Scompatta lo zip in una pennetta FAT32; box spento, pennetta davanti, accendi; quando il display mostra **USB** premi Power sul frontale (**Flash**) |
 | Dreambox DM800se | — | Sperimentale, non ancora pubblicato |
 
 Dopo l'installazione: pagina web su `http://<ip-del-box>/`, utente `root` senza
