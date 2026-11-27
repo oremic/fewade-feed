@@ -1,13 +1,13 @@
 Package: dm-ui
-Version: 1.0-r1
+Version: 1.0-r2
 Depends: gstreamer1.0 (>= 1.28.8), gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.44+git0+34106fee69), libcrypt2 (>= 4.5.2), libcurl4 (>= 8.23.0), libglib-2.0-0 (>= 2.90.0), libjpeg62 (>= 3.2.0), tvheadend
 Recommends: avahi-utils, cifs-utils, djmount, kernel-module-cifs, kernel-module-fuse, kernel-module-hmac, kernel-module-md4, smbclient, smbnetfs, update-rc.d
 Section: base
 Architecture: mips32el
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 95b8179f9d867dd12bfaa167baef39c3
-Size: 1458886
-Filename: dm-ui_1.0-r1_mips32el.ipk
+MD5Sum: 742556f00b00c842d1d87ef3f2d75f40
+Size: 1460306
+Filename: dm-ui_1.0-r2_mips32el.ipk
 Source: dm-ui.bb
 Description: dm-ui: interfaccia TV snella per DM820, client di Tvheadend
 OE: dm-ui
