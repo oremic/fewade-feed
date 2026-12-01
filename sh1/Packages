@@ -15,3 +15,37 @@ License: MIT
 Priority: optional
 
 
+Package: gstreamer1.0-plugins-bad-mpegtsmux
+Version: 1.26.10-r0
+Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libglib-2.0-0 (>= 2.84.0), libgstaudio-1.0-0 (>= 1.26.10), libgstmpegts-1.0-0 (>= 1.26.10), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libgstvideo-1.0-0 (>= 1.26.10)
+Section: multimedia
+Architecture: mips32el
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 009e0f09259e7ce945c37bd06eb915fa
+Size: 54900
+Filename: gstreamer1.0-plugins-bad-mpegtsmux_1.26.10-r0_mips32el.ipk
+Source: gstreamer1.0-plugins-bad_1.22.12.bb
+Description: GStreamer 1.0 plugin for mpegtsmux
+OE: gstreamer1.0-plugins-bad
+HomePage: https://gstreamer.freedesktop.org/
+License: LGPL-2.1-or-later
+Priority: optional
+
+
+Package: gstreamer1.0-plugins-good-adaptivedemux2
+Version: 1.26.10-r0
+Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libcrypto3 (>= 3.5.9), libglib-2.0-0 (>= 2.84.0), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libxml2 (>= 2.12.10)
+Section: multimedia
+Architecture: mips32el
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0be992873eed482cc0871d4dcf3d343c
+Size: 249322
+Filename: gstreamer1.0-plugins-good-adaptivedemux2_1.26.10-r0_mips32el.ipk
+Source: gstreamer1.0-plugins-good_1.22.12.bb
+Description: GStreamer 1.0 plugin for adaptivedemux2
+OE: gstreamer1.0-plugins-good
+HomePage: https://gstreamer.freedesktop.org/
+License: LGPL-2.1-or-later
+Priority: optional
+
+
