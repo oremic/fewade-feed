@@ -32,3 +32,8 @@ echo "src/gz fewade https://raw.githubusercontent.com/oremic/fewade-feed/main/dm
 `opkg update && opkg upgrade`.
 
 Cartelle: `dm820/`, `sh1/`, `dm800se/` — pacchetti `.ipk` e indice opkg (`Packages.gz`).
+
+## App per Fire TV
+
+`fire/fewade-iptv.apk`: app IPTV per Fire TV Stick (Live/Film/Serie dal decoder di casa, canali italiani in chiaro nei Preferiti).
+Si installa la prima volta con Downloader; poi l'app controlla `fire/versione.json` all'avvio e propone da sola gli aggiornamenti.
