@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fewade · invia lista alla TV</title>
+<style>
+	:root { --bg: #0f141a; --pan: #1d2732; --txt: #e8edf2; --dim: #9aa7b4; --acc: #1e7bf0; }
+	body { margin: 0; padding: 24px 16px; background: var(--bg); color: var(--txt); font: 17px/1.45 system-ui, -apple-system, sans-serif; }
+	main { max-width: 560px; margin: auto; }
+	h1 { font-size: 22px; }
+	textarea { width: 100%; box-sizing: border-box; min-height: 110px; padding: 12px; font: inherit; border-radius: 10px; border: 1px solid #33414f; background: var(--pan); color: #fff; }
+	button { width: 100%; margin-top: 14px; padding: 14px; font: inherit; font-weight: 600; border: 0; border-radius: 10px; background: var(--acc); color: #fff; }
+	p.dim { color: var(--dim); font-size: 15px; }
+	#esito { margin-top: 16px; padding: 12px; border-radius: 10px; display: none; }
+</style>
+</head>
+<body>
+<main>
+	<h1>Invia la lista alla TV</h1>
+	<p>Incolla il link della lista: Xtream (<code>get.php?username=…&amp;password=…</code>) oppure m3u.</p>
+	<textarea id="link" placeholder="http://…" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+	<button id="invia">Invia alla TV</button>
+	<div id="esito"></div>
+	<p class="dim">Il link viene cifrato qui sul telefono con una chiave che c'è solo nel codice QR della TV,
+	e passa da ntfy.sh già cifrato e senza essere conservato. Nessuno lo salva: resta solo nella TV.
+	La pagina sulla TV (Impostazioni) deve restare aperta mentre invii.</p>
+</main>
+<script>
+// t = canale ntfy, k = chiave (base64url, una per volta): stanno dopo il # e non arrivano a nessun server
+var p = {};
+location.hash.slice(1).split('&').forEach(function (x) { var i = x.indexOf('='); if (i > 0) p[x.slice(0, i)] = x.slice(i + 1); });
+var esito = document.getElementById('esito');
+function mostra(t, ok) { esito.textContent = t; esito.style.display = 'block'; esito.style.background = ok ? '#16351f' : '#4a1c1c'; }
+function daB64url(s) { var b = atob(s.replace(/-/g, '+').replace(/_/g, '/')), a = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; }
+if (!p.t || !p.k) mostra('Apri questa pagina inquadrando il codice QR nelle Impostazioni dell\'app sulla TV.', false);
+document.getElementById('invia').onclick = function () {
+	var link = document.getElementById('link').value.trim();
+	if (!p.t || !p.k) return mostra('Manca il codice della TV: inquadra di nuovo il QR.', false);
+	if (!/^https?:\/\//.test(link)) return mostra('Il link deve iniziare con http:// o https://', false);
+	var chiave = daB64url(p.k), testo = new TextEncoder().encode(link);
+	if (testo.length > chiave.length) return mostra('Link troppo lungo (massimo ' + chiave.length + ' caratteri).', false);
+	var c = '';
+	for (var i = 0; i < testo.length; i++) c += String.fromCharCode(testo[i] ^ chiave[i]);
+	fetch('https://ntfy.sh/' + p.t, { method: 'POST', body: btoa(c), headers: { 'Cache': 'no' } })
+		.then(function (r) { if (!r.ok) throw r.status; mostra('Inviato: guarda la TV.', true); })
+		.catch(function (e) { mostra('Invio non riuscito (' + e + '). Riprova.', false); });
+};
+</script>
+</body>
+</html>
