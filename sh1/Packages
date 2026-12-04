@@ -1,13 +1,13 @@
 Package: dm-ui
-Version: 1.0-r7
+Version: 1.0-r8
 Depends: gstreamer1.0 (>= 1.26.10), gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.39+git0+be1e627cd7), libcrypt2 (>= 4.4.36), libcurl4 (>= 8.7.1), libglib-2.0-0 (>= 2.84.0), libjpeg62 (>= 3.0.1), tvheadend
 Recommends: update-rc.d
 Section: base
 Architecture: mips32el
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6358ccbad85cbda87640980e4d404fc8
-Size: 1220758
-Filename: dm-ui_1.0-r7_mips32el.ipk
+MD5Sum: 4625d0c1f360e1548986e847916dbbc0
+Size: 1221994
+Filename: dm-ui_1.0-r8_mips32el.ipk
 Source: dm-ui.bb
 Description: dm-ui: interfaccia TV fewade, client di Tvheadend (Zgemma Star H2)
 OE: dm-ui
