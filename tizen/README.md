@@ -53,7 +53,7 @@ Per Xtream, sotto «Lista salvata» compare la **scadenza** dell'abbonamento.
 
 ## Come si usa
 
-In alto le schede: **Italia LCN · Live · Film · Serie · Cerca · Impostazioni** (sinistra/destra per cambiare, giù per entrare).
+In alto le schede: **Italia LCN · Live · Film · Serie · TV decoder · Cerca · Impostazioni** (sinistra/destra per cambiare, giù per entrare).
 Ogni scheda ha i **gruppi** a sinistra; OK su un gruppo e l'elenco prende il posto dei gruppi; **INDIETRO** torna ai gruppi.
 In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 
@@ -68,6 +68,17 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - **OK** o **sinistra/destra**: elenco canali sopra il video con il programma in onda.
   Nell'elenco CH+/CH− cambiano pagina; **primo OK** = anteprima piccola accanto all'elenco, **secondo OK** = tutto schermo.
 - **INDIETRO**: torna alla lista.
+
+### Preferiti, ordine e liste (come sul decoder e sulla Fire TV)
+- **OK tenuto premuto** su un canale, film o serie: aggiunge o toglie dai **★ Preferiti** (gruppo in cima a Live, Film e Serie, stella accanto al titolo).
+  Se la lista viene da un decoder fewade i preferiti si salvano **sul decoder**: sono gli stessi sulla Fire TV, sul decoder e sulle altre TV.
+- **Tasto blu**: ordine dell'elenco (*ordine della lista*, *A-Z*, *ultimi inseriti*). **Tasto verde**: Cerca.
+- Le categorie **escluse dalla pagina web del decoder** non compaiono; nemmeno quelle per adulti e le righe separatrici.
+- Se sul decoder ci sono più liste: Impostazioni avanzate › *Lista del decoder* (OK passa alla successiva).
+
+### TV decoder
+- I canali **digitale terrestre e satellite** dei decoder fewade di casa (uno o più), con guida e anteprima come in Live.
+- I decoder si trovano da soli quando prendi la lista (Impostazioni avanzate).
 
 ### Film
 - **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Vista di Film e Serie).
@@ -104,8 +115,10 @@ INDIETRO fino alle schede in alto, poi ancora INDIETRO: compare *Uscire da fewad
 |---|---|
 | Frecce / OK | muoversi / scegliere |
 | INDIETRO | livello precedente, chiude anteprime ed elenchi |
-| OK tenuto 1 s | Impostazioni |
+| OK tenuto 1 s | su un titolo: ★ preferiti; altrove: Impostazioni |
 | CH+ / CH− | pagina precedente/successiva; in visione: canale precedente/successivo |
 | Numeri | canale LCN |
 | Rosso / Giallo | Film e Serie: elenco ↔ card |
+| Blu | ordine dell'elenco |
+| Verde | Cerca |
 | Giù (in visione film) | lingua e sottotitoli |
