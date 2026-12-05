@@ -1,51 +1,48 @@
 Package: dm-ui
-Version: 1.0-r8
+Version: 1.0-r9
+Description: dm-ui: interfaccia TV fewade, client di Tvheadend (Zgemma Star H2)
+Section: base
+Priority: optional
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2b0355b527b6442a787e87ca8d83562c
+Size: 1215516
+Filename: dm-ui_1.0-r9_mips32el.ipk
+License: MIT
+Architecture: mips32el
+OE: dm-ui
 Depends: gstreamer1.0 (>= 1.26.10), gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.39+git0+be1e627cd7), libcrypt2 (>= 4.4.36), libcurl4 (>= 8.7.1), libglib-2.0-0 (>= 2.84.0), libjpeg62 (>= 3.0.1), tvheadend
 Recommends: update-rc.d
-Section: base
-Architecture: mips32el
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4625d0c1f360e1548986e847916dbbc0
-Size: 1221994
-Filename: dm-ui_1.0-r8_mips32el.ipk
 Source: dm-ui.bb
-Description: dm-ui: interfaccia TV fewade, client di Tvheadend (Zgemma Star H2)
-OE: dm-ui
-License: MIT
-Priority: optional
-
 
 Package: gstreamer1.0-plugins-bad-mpegtsmux
 Version: 1.26.10-r0
-Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libglib-2.0-0 (>= 2.84.0), libgstaudio-1.0-0 (>= 1.26.10), libgstmpegts-1.0-0 (>= 1.26.10), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libgstvideo-1.0-0 (>= 1.26.10)
+Description: GStreamer 1.0 plugin for mpegtsmux
 Section: multimedia
-Architecture: mips32el
+Priority: optional
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 MD5Sum: 009e0f09259e7ce945c37bd06eb915fa
 Size: 54900
 Filename: gstreamer1.0-plugins-bad-mpegtsmux_1.26.10-r0_mips32el.ipk
-Source: gstreamer1.0-plugins-bad_1.22.12.bb
-Description: GStreamer 1.0 plugin for mpegtsmux
-OE: gstreamer1.0-plugins-bad
-HomePage: https://gstreamer.freedesktop.org/
 License: LGPL-2.1-or-later
-Priority: optional
-
+Architecture: mips32el
+OE: gstreamer1.0-plugins-bad
+Homepage: https://gstreamer.freedesktop.org/
+Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libglib-2.0-0 (>= 2.84.0), libgstaudio-1.0-0 (>= 1.26.10), libgstmpegts-1.0-0 (>= 1.26.10), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libgstvideo-1.0-0 (>= 1.26.10)
+Source: gstreamer1.0-plugins-bad_1.22.12.bb
 
 Package: gstreamer1.0-plugins-good-adaptivedemux2
 Version: 1.26.10-r0
-Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libcrypto3 (>= 3.5.9), libglib-2.0-0 (>= 2.84.0), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libxml2 (>= 2.12.10)
+Description: GStreamer 1.0 plugin for adaptivedemux2
 Section: multimedia
-Architecture: mips32el
+Priority: optional
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 MD5Sum: 0be992873eed482cc0871d4dcf3d343c
 Size: 249322
 Filename: gstreamer1.0-plugins-good-adaptivedemux2_1.26.10-r0_mips32el.ipk
-Source: gstreamer1.0-plugins-good_1.22.12.bb
-Description: GStreamer 1.0 plugin for adaptivedemux2
-OE: gstreamer1.0-plugins-good
-HomePage: https://gstreamer.freedesktop.org/
 License: LGPL-2.1-or-later
-Priority: optional
-
+Architecture: mips32el
+OE: gstreamer1.0-plugins-good
+Homepage: https://gstreamer.freedesktop.org/
+Depends: gstreamer1.0 (>= 1.26.10), libc6 (>= 2.39+git0+be1e627cd7), libcrypto3 (>= 3.5.9), libglib-2.0-0 (>= 2.84.0), libgstpbutils-1.0-0 (>= 1.26.10), libgsttag-1.0-0 (>= 1.26.10), libxml2 (>= 2.12.10)
+Source: gstreamer1.0-plugins-good_1.22.12.bb
 
