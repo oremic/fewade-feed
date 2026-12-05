@@ -40,11 +40,11 @@ Icona e nome dell'app cambiano solo reinstallando il `.wgt`.
 
 ## Prima configurazione: la tua lista
 
-Impostazioni › **Lista IPTV (link o Xtream)** oppure › **Lista dal decoder fewade**. Tre modi:
+Impostazioni › **Lista IPTV (link o Xtream)** oppure › **Impostazioni avanzate**. Tre modi:
 
 - **Dal telefono (codice QR)**: inquadra il QR, incolla il link della lista e premi *Invia alla TV*.
   Il link arriva cifrato (la chiave è solo nel QR) e compare nel campo: **premi Salva** per usarlo, altrimenti non cambia nulla.
-- **Dal decoder fewade di casa**: Lista dal decoder fewade › *Prendi lista dal decoder* (IP vuoto = lo cerca da solo nella rete).
+- **Da un apparecchio fewade di casa** (decoder DM820, DM800se, Zgemma Star H2 o qualsiasi box con fewade): Impostazioni avanzate › *Prendi lista dal decoder* (IP vuoto = prova tutti gli apparecchi della rete e usa il primo con una lista). Sotto vedi da chi è stata presa e quali apparecchi fewade ci sono in casa. La lista si inserisce una volta sola dalla pagina web del decoder.
   *All'avvio dal decoder: SÌ/NO* decide se, senza lista salvata, l'app la prende da sola a ogni avvio.
 - **A mano**: link m3u o `get.php?username=…` (diventa Xtream da solo), oppure server, utente e password Xtream, poi **Salva**.
 
@@ -92,7 +92,7 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - Ogni risultato dice dove si trova (es. *Film › Commedia*); **OK** ti porta lì: scheda, gruppo e voce già selezionati.
 
 ### Impostazioni
-Sezioni a sinistra: **Lista IPTV (link o Xtream)**, **Lista dal decoder fewade**, **Vista di Film e Serie**, **Aggiornamento app**.
+Sezioni a sinistra: **Lista IPTV (link o Xtream)**, **Impostazioni avanzate**, **Vista di Film e Serie**, **Aggiornamento app**.
 **OK tenuto premuto un secondo** apre le Impostazioni da qualsiasi punto.
 
 ### Uscire
