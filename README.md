@@ -37,3 +37,9 @@ Cartelle: `dm820/`, `sh1/`, `dm800se/` — pacchetti `.ipk` e indice opkg (`Pack
 
 `fire/fewade-iptv.apk`: app IPTV per Fire TV Stick (Live/Film/Serie dal decoder di casa, canali italiani in chiaro nei Preferiti).
 Si installa la prima volta con Downloader; poi l'app controlla `fire/versione.json` all'avvio e propone da sola gli aggiornamenti.
+
+## App per TV Samsung (Tizen)
+
+`tizen/fewade-iptv.wgt`: app IPTV per TV Samsung (canali Italia LCN con guida, Live/Film/Serie dalla tua lista, ricerca, riprendi).
+Si installa una volta in modalità sviluppatore; poi si aggiorna da sola controllando `tizen/versione.json` all'avvio.
+Guida completa (installazione e uso di ogni sezione): [tizen/README.md](tizen/README.md).

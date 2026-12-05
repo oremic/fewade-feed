@@ -1,0 +1,109 @@
+# fewade IPTV per TV Samsung (Tizen)
+
+App per TV Samsung Smart TV con Tizen (dal 2017 in poi; provata su UE65MU7000, Tizen 3):
+canali italiani in chiaro con numerazione LCN e guida TV, più la **tua** lista IPTV
+(Xtream o m3u) divisa in Live, Film e Serie.
+
+La lista personale resta solo sulla TV: non passa da questo repository né da altri server.
+
+## Installazione (una volta sola)
+
+L'app non è nello store Samsung: si installa in **modalità sviluppatore** da un computer
+nella stessa rete della TV.
+
+1. **Modalità sviluppatore sulla TV**
+   - Apri **APPS** e digita `1 2 3 4 5` col telecomando (sullo Smart Remote: tasto **123** → tastierino a schermo).
+   - Metti **Developer mode** su **On** e scrivi l'**IP del computer** da cui installerai.
+   - Spegni e riaccendi la TV (meglio staccando la spina per 30 secondi).
+2. **Scarica l'app** sul computer:
+   ```
+   curl -LO https://raw.githubusercontent.com/oremic/fewade-feed/main/tizen/fewade-iptv.wgt
+   ```
+3. **Installa** (serve Docker; sostituisci `IP_TV` con l'indirizzo della TV, lo trovi in
+   Impostazioni › Generali › Rete › Stato rete):
+   ```
+   docker run --rm -v "$PWD":/app vitalets/tizen-webos-sdk sh -c \
+     "sdb connect IP_TV && tizen install -n fewade-iptv.wgt -s IP_TV:26101 -- /app && tizen run -p FewadeIPTV.iptv -s IP_TV:26101"
+   ```
+   Con Tizen Studio installato al posto di Docker bastano gli stessi comandi `sdb connect` e `tizen install`.
+4. Per averla nella barra in basso: **APPS** › tieni premuto **OK** su *fewade IPTV* › **Aggiungi alla Home**.
+
+Consiglio: dal router assegna alla TV un **indirizzo fisso** (prenotazione DHCP), così il comando di installazione resta sempre lo stesso.
+
+### Aggiornamenti
+
+Non serve reinstallare: a ogni avvio l'app controlla `tizen/versione.json` in questo repository e,
+se c'è una versione nuova, scarica da sola i file e si ricarica (se stai guardando qualcosa,
+la usa alla prossima apertura). Controllo a mano: Impostazioni › Aggiornamenti › *Cerca aggiornamenti*.
+Icona e nome dell'app cambiano solo reinstallando il `.wgt`.
+
+## Prima configurazione: la tua lista
+
+Impostazioni › **La mia lista** (oppure › **Decoder fewade**). Tre modi:
+
+- **Dal telefono (codice QR)**: inquadra il QR, incolla il link della lista e premi *Invia alla TV*.
+  Il link arriva cifrato (la chiave è solo nel QR) e compare nel campo: **premi Salva** per usarlo, altrimenti non cambia nulla.
+- **Dal decoder fewade di casa**: Decoder fewade › *Prendi lista dal decoder* (IP vuoto = lo cerca da solo nella rete).
+  *All'avvio dal decoder: SÌ/NO* decide se, senza lista salvata, l'app la prende da sola a ogni avvio.
+- **A mano**: link m3u o `get.php?username=…` (diventa Xtream da solo), oppure server, utente e password Xtream, poi **Salva**.
+
+**Togli lista** cancella lista e decoder e spegne il caricamento automatico.
+Per Xtream, sotto «Lista salvata» compare la **scadenza** dell'abbonamento.
+
+## Come si usa
+
+In alto le schede: **Italia LCN · Live · Film · Serie · Cerca · Impostazioni** (sinistra/destra per cambiare, giù per entrare).
+Ogni scheda ha i **gruppi** a sinistra; OK su un gruppo e l'elenco prende il posto dei gruppi; **INDIETRO** torna ai gruppi.
+In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
+
+### Italia LCN e Live
+- Gruppi: *Tutti i canali*, *Italia LCN*, *Italia Altri*; in **Live** il primo gruppo è sempre *Italia LCN*, seguito dai gruppi della tua lista.
+- A destra la **guida TV** del canale selezionato.
+- **Primo OK** su un canale: anteprima piccola sopra la guida (puoi continuare a scorrere). **Secondo OK** sullo stesso canale: tutto schermo. INDIETRO chiude l'anteprima.
+- I **numeri** del telecomando portano al canale LCN (es. `5` = Canale 5).
+
+### Durante la visione di un canale
+- **CH+/CH−** o **su/giù**: canale precedente/successivo.
+- **OK** o **sinistra/destra**: elenco canali sopra il video con il programma in onda.
+  Nell'elenco CH+/CH− cambiano pagina; **primo OK** = anteprima piccola accanto all'elenco, **secondo OK** = tutto schermo.
+- **INDIETRO**: torna alla lista.
+
+### Film
+- **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Aspetto).
+- OK su un film lasciato a metà: *Riprendi da …* oppure *Dall'inizio*.
+
+### Serie
+- A destra della lista, per la serie selezionata:
+  - **Stagione ▾** e **Episodio ▾**: sinistra/destra cambiano, OK apre l'elenco a tendina;
+  - **Riprendi da … / Ricomincia** (oppure *Guarda* se non l'hai mai visto);
+  - trama, durata e data dell'episodio.
+- Entrando in una serie il cursore è già sull'**ultimo episodio visto**; negli elenchi gli episodi a metà mostrano *riprende da …*.
+
+### Durante film ed episodi
+- **OK**: pausa / riprendi. In basso la barra con titolo, avanzamento e *tempo / durata*.
+- **Sinistra/destra**: indietro/avanti; più premi di seguito, più salta (10 s, 20 s, 30 s, 1 min, 2 min, 5 min).
+- **Giù**: riga **Lingua / Sottotitoli** (sinistra/destra per scegliere, OK per cambiare, INDIETRO chiude).
+- **Riprendi** riparte un paio di fotogrammi chiave prima del punto lasciato.
+
+### Cerca
+- Giù e OK per scrivere con la tastiera della TV: cerca tra canali Italia, Live, Film e Serie (maiuscole e accenti non contano, anche più parole).
+- Ogni risultato dice dove si trova (es. *Film › Commedia*); **OK** ti porta lì: scheda, gruppo e voce già selezionati.
+
+### Impostazioni
+Sezioni a sinistra: **La mia lista**, **Decoder fewade**, **Aspetto**, **Aggiornamenti**.
+**OK tenuto premuto un secondo** apre le Impostazioni da qualsiasi punto.
+
+### Uscire
+INDIETRO fino alle schede in alto, poi ancora INDIETRO: compare *Uscire da fewade IPTV?* con **Esci / Annulla**.
+
+## Tasti in breve
+
+| Tasto | Cosa fa |
+|---|---|
+| Frecce / OK | muoversi / scegliere |
+| INDIETRO | livello precedente, chiude anteprime ed elenchi |
+| OK tenuto 1 s | Impostazioni |
+| CH+ / CH− | pagina precedente/successiva; in visione: canale precedente/successivo |
+| Numeri | canale LCN |
+| Rosso / Giallo | Film e Serie: elenco ↔ card |
+| Giù (in visione film) | lingua e sottotitoli |
