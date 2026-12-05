@@ -5,6 +5,7 @@ canali italiani in chiaro con numerazione LCN e guida TV, più la **tua** lista 
 (Xtream o m3u) divisa in Live, Film e Serie.
 
 La lista personale resta solo sulla TV: non passa da questo repository né da altri server.
+Qui ci sono solo l'app da installare e i file compressi degli aggiornamenti automatici: il sorgente non è pubblico.
 
 ## Installazione (una volta sola)
 
@@ -34,16 +35,16 @@ Consiglio: dal router assegna alla TV un **indirizzo fisso** (prenotazione DHCP)
 
 Non serve reinstallare: a ogni avvio l'app controlla `tizen/versione.json` in questo repository e,
 se c'è una versione nuova, scarica da sola i file e si ricarica (se stai guardando qualcosa,
-la usa alla prossima apertura). Controllo a mano: Impostazioni › Aggiornamenti › *Cerca aggiornamenti*.
+la usa alla prossima apertura). Controllo a mano: Impostazioni › Aggiornamento app › *Cerca aggiornamenti*.
 Icona e nome dell'app cambiano solo reinstallando il `.wgt`.
 
 ## Prima configurazione: la tua lista
 
-Impostazioni › **La mia lista** (oppure › **Decoder fewade**). Tre modi:
+Impostazioni › **Lista IPTV (link o Xtream)** oppure › **Lista dal decoder fewade**. Tre modi:
 
 - **Dal telefono (codice QR)**: inquadra il QR, incolla il link della lista e premi *Invia alla TV*.
   Il link arriva cifrato (la chiave è solo nel QR) e compare nel campo: **premi Salva** per usarlo, altrimenti non cambia nulla.
-- **Dal decoder fewade di casa**: Decoder fewade › *Prendi lista dal decoder* (IP vuoto = lo cerca da solo nella rete).
+- **Dal decoder fewade di casa**: Lista dal decoder fewade › *Prendi lista dal decoder* (IP vuoto = lo cerca da solo nella rete).
   *All'avvio dal decoder: SÌ/NO* decide se, senza lista salvata, l'app la prende da sola a ogni avvio.
 - **A mano**: link m3u o `get.php?username=…` (diventa Xtream da solo), oppure server, utente e password Xtream, poi **Salva**.
 
@@ -57,7 +58,7 @@ Ogni scheda ha i **gruppi** a sinistra; OK su un gruppo e l'elenco prende il pos
 In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 
 ### Italia LCN e Live
-- Gruppi: *Tutti i canali*, *Italia LCN*, *Italia Altri*; in **Live** il primo gruppo è sempre *Italia LCN*, seguito dai gruppi della tua lista.
+- Gruppi: *Tutti i canali*, *Canali principali (LCN)*, *Altri canali italiani*; in **Live** il primo gruppo è sempre *Canali italiani (LCN)*, seguito dai gruppi della tua lista.
 - A destra la **guida TV** del canale selezionato.
 - **Primo OK** su un canale: anteprima piccola sopra la guida (puoi continuare a scorrere). **Secondo OK** sullo stesso canale: tutto schermo. INDIETRO chiude l'anteprima.
 - I **numeri** del telecomando portano al canale LCN (es. `5` = Canale 5).
@@ -69,7 +70,7 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - **INDIETRO**: torna alla lista.
 
 ### Film
-- **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Aspetto).
+- **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Vista di Film e Serie).
 - OK su un film lasciato a metà: *Riprendi da …* oppure *Dall'inizio*.
 
 ### Serie
@@ -90,7 +91,7 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - Ogni risultato dice dove si trova (es. *Film › Commedia*); **OK** ti porta lì: scheda, gruppo e voce già selezionati.
 
 ### Impostazioni
-Sezioni a sinistra: **La mia lista**, **Decoder fewade**, **Aspetto**, **Aggiornamenti**.
+Sezioni a sinistra: **Lista IPTV (link o Xtream)**, **Lista dal decoder fewade**, **Vista di Film e Serie**, **Aggiornamento app**.
 **OK tenuto premuto un secondo** apre le Impostazioni da qualsiasi punto.
 
 ### Uscire
