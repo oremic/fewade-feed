@@ -85,7 +85,7 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - **Sinistra/destra**: indietro/avanti; più premi di seguito, più salta (10 s, 20 s, 30 s, 1 min, 2 min, 5 min).
 - **Giù**: riga **Lingua / Sottotitoli** (sinistra/destra per scegliere, OK per cambiare, INDIETRO chiude).
 - **Riprendi** riparte un paio di fotogrammi chiave prima del punto lasciato.
-- **Fine episodio**: conto alla rovescia di 10 s per il successivo (anche alla stagione dopo); OK = *Guarda ora*, INDIETRO = annulla.
+- **Ultimi 20 secondi di un episodio**: in basso a destra *Prossimo: S… E…* con **Guarda il successivo** (OK). Se non fai niente, alla fine torni al menu della serie con il successivo già selezionato; INDIETRO chiude il riquadro.
 
 ### Cerca
 - Giù e OK per scrivere con la tastiera della TV: cerca tra canali Italia, Live, Film e Serie (maiuscole e accenti non contano, anche più parole).
