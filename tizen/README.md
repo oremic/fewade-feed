@@ -98,6 +98,7 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
   - **Stagione ▾** e **Episodio ▾**: sinistra/destra cambiano, OK apre l'elenco a tendina;
   - **Riprendi da … / Ricomincia** (oppure *Guarda* se non l'hai mai visto);
   - trama, durata e data dell'episodio.
+- Vista a **card**: sinistra/destra scorrono tutte le serie in fila (a fine riga si passa alla riga dopo), **OK** apre stagioni ed episodi.
 - Entrando in una serie il cursore è già sull'**ultimo episodio visto**; negli elenchi gli episodi a metà mostrano *riprende da …*.
 
 ### Durante film ed episodi
