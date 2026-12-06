@@ -80,6 +80,13 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 - I canali **digitale terrestre e satellite** dei decoder fewade di casa (uno o più), con guida e anteprima come in Live.
 - I decoder si trovano da soli quando prendi la lista (Impostazioni avanzate).
 
+### Pausa sulla diretta (timeshift), canali della scheda TV decoder
+- Durante un canale del decoder premi **⏯** (o il tasto **giallo**): l'immagine si ferma e il decoder registra il canale sul suo disco.
+- **⏯ / OK** riprende da dove avevi fermato. Poi: **OK** pausa, **sinistra/destra** indietro/avanti (più premi, più salta),
+  la barra dice quanto sei indietro rispetto alla diretta. **Avanti fino in fondo** = torni in diretta.
+- **INDIETRO**, **CH+/CH−** o un altro canale chiudono il timeshift: la registrazione si cancella da sola
+  (anche se la TV si spegne: dopo 2 minuti la toglie il decoder). Serve il decoder aggiornato (dm-ui r10 o successivo) con il disco.
+
 ### Film
 - **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Vista di Film e Serie).
 - Vista a **card**: il primo **OK** apre la **scheda del film** (copertina, anno, durata, genere, voto, regia, cast e trama) con **Guarda** (o *Riprendi da … / Dall'inizio*) e **Chiudi**.

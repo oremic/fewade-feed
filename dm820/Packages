@@ -1,12 +1,12 @@
 Package: dm-ui
-Version: 1.0-r9
+Version: 1.0-r10
 Description: dm-ui: interfaccia TV snella per DM820, client di Tvheadend
 Section: base
 Priority: optional
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e7f511808b8e2b95152935c288d98f36
-Size: 1452994
-Filename: dm-ui_1.0-r9_mips32el.ipk
+MD5Sum: b3d90bc01560626c588104ec12988c78
+Size: 1455076
+Filename: dm-ui_1.0-r10_mips32el.ipk
 License: MIT
 Architecture: mips32el
 OE: dm-ui
