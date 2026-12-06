@@ -82,7 +82,8 @@ In elenchi e gruppi **CH+ / CH−** vanno alla pagina precedente/successiva.
 
 ### Film
 - **Tasto rosso o giallo**: vista a **elenco** o a **card** con la copertina (anche da Impostazioni › Vista di Film e Serie).
-- OK su un film lasciato a metà: *Riprendi da …* oppure *Dall'inizio*.
+- Vista a **card**: il primo **OK** apre la **scheda del film** (copertina, anno, durata, genere, voto, regia, cast e trama) con **Guarda** (o *Riprendi da … / Dall'inizio*) e **Chiudi**.
+- Vista a **elenco**: OK parte subito; se il film era lasciato a metà: *Riprendi da …* oppure *Dall'inizio*.
 
 ### Serie
 - A destra della lista, per la serie selezionata:
