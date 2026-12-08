@@ -12,6 +12,11 @@ Qui ci sono solo l'app da installare e i file compressi degli aggiornamenti auto
 L'app non è nello store Samsung: si installa in **modalità sviluppatore** da un computer
 nella stessa rete della TV.
 
+**Il modo facile (PC Windows o Mac, nessun comando):** usa l'installatore con un pulsante →
+[guida passo passo con le schermate](../installatore/README.md).
+
+**Per esperti (Docker o Tizen Studio):**
+
 1. **Modalità sviluppatore sulla TV**
    - Apri **APPS** e digita `1 2 3 4 5` col telecomando (sullo Smart Remote: tasto **123** → tastierino a schermo).
    - Metti **Developer mode** su **On** e scrivi l'**IP del computer** da cui installerai.

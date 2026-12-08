@@ -42,4 +42,5 @@ Si installa la prima volta con Downloader; poi l'app controlla `fire/versione.js
 
 `tizen/fewade-iptv.wgt`: app IPTV per TV Samsung (canali Italia LCN con guida, Live/Film/Serie dalla tua lista, ricerca, riprendi).
 Si installa una volta in modalità sviluppatore; poi si aggiorna da sola controllando `tizen/versione.json` all'avvio.
+**Installazione facile da PC o Mac con un pulsante:** [installatore/README.md](installatore/README.md).
 Guida completa (installazione e uso di ogni sezione): [tizen/README.md](tizen/README.md).
