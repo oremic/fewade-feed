@@ -44,3 +44,9 @@ Si installa la prima volta con Downloader; poi l'app controlla `fire/versione.js
 Si installa una volta in modalità sviluppatore; poi si aggiorna da sola controllando `tizen/versione.json` all'avvio.
 **Installazione facile da PC o Mac con un pulsante:** [installatore/README.md](installatore/README.md).
 Guida completa (installazione e uso di ogni sezione): [tizen/README.md](tizen/README.md).
+
+## App per TV LG (webOS)
+
+`webos/fewade-iptv.ipk`: la stessa app della TV Samsung per TV LG con webOS. **Non ancora provata su una TV LG vera.**
+Si installa una volta in modalità sviluppatore (con il programma gratuito webOS Dev Manager, senza comandi); poi si aggiorna da sola controllando `webos/versione.json` all'avvio.
+Guida (installazione e differenze rispetto a Samsung): [webos/README.md](webos/README.md).
