@@ -7,7 +7,8 @@ Serve:
 - una TV Samsung Smart TV con Tizen (dal 2017 in poi);
 - un PC Windows 10/11 o un Mac (macOS 11 o più recente) **collegato alla stessa rete di casa** della TV.
 
-> Fase di prova: l'installatore è nuovo. Se qualcosa non va, la pagina mostra cosa ha risposto la TV.
+> Provato da Mac su una TV Samsung del 2017 (installazione in circa 5 secondi); su Windows non ancora provato.
+> Se qualcosa non va, la pagina mostra cosa ha risposto la TV.
 
 ---
 
