@@ -11,20 +11,86 @@ Qui ci sono solo l'app da installare e i file compressi degli aggiornamenti auto
 
 ## Installazione (una volta sola)
 
-L'app non è nello store LG: si installa in **modalità sviluppatore** da un computer nella stessa rete della TV,
-con un programma gratuito già pronto, **webOS Dev Manager**. Non servono comandi.
+L'app non è nello store LG. Ci sono due modi:
+
+| | **A. Root + Homebrew Channel** | **B. Modalità sviluppatore LG** |
+|---|---|---|
+| Cosa serve | una pennetta USB | un computer e un account LG gratuito |
+| Funziona su | solo alcune TV/firmware (si controlla prima) | tutte le TV LG webOS |
+| Scadenza | **nessuna** | 50 ore, da allungare |
+| Aggiornamenti dell'app | da soli, e anche dalla TV col telecomando | da soli |
+| Ufficiale | **no** | sì (strumento LG per sviluppatori) |
+
+Se la tua TV si può sbloccare conviene **A**; altrimenti **B**.
+
+## Metodo A: root con pennetta USB e Homebrew Channel
+
+> ⚠️ **Non è un metodo ufficiale LG.** Usa una falla del sistema della TV per sbloccarla («root») e installare
+> **Homebrew Channel**, un negozio di app libero. Lo fai a tuo rischio: LG può non riconoscere la garanzia
+> per problemi legati allo sblocco. Di solito la TV funziona come prima e un ripristino di fabbrica
+> o un aggiornamento LG tolgono lo sblocco.
+
+### A1. Controlla se la tua TV si può sbloccare
+
+1. Sulla TV: **Impostazioni › Tutte le impostazioni › Generali › Informazioni su questa TV**:
+   annota **modello** e **versione del software** (firmware).
+2. Sul computer o sul telefono apri [CanI.RootMy.TV](https://cani.rootmy.tv/), scrivi il firmware
+   e guarda quale metodo indica:
+   - **DejaVuln** → segui A2 (pennetta USB, niente computer);
+   - **faultmanager** → serve prima la modalità sviluppatore (metodo B) e qualche comando via SSH:
+     istruzioni su [faultmanager-autoroot](https://github.com/throwaway96/faultmanager-autoroot);
+   - nessuno → la tua TV non si può sbloccare: usa il metodo B.
+3. **Non aggiornare il software della TV** prima di sbloccarla: gli aggiornamenti LG chiudono la falla.
+
+### A2. Sblocca con la pennetta (DejaVuln)
+
+1. Scarica `dejavuln-autoroot-….zip` (non i file «Source code») dalla
+   [pagina dei download](https://github.com/throwaway96/dejavuln-autoroot/releases/latest).
+2. Usa una pennetta USB **FAT32 o NTFS con una sola partizione** e scompatta lo zip
+   **direttamente nella pennetta** (il file `autoroot.sh` deve stare subito dentro, non in una cartella in più).
+3. Se sulla TV c'è l'app **Developer Mode**, **disinstallala** (non va mai tenuta su una TV sbloccata).
+4. Inserisci la pennetta nella TV (dev'essere l'unica collegata).
+5. Apri l'app **Musica** (o *Lettore multimediale*), entra nella pennetta e apri l'unica cartella strana che vedi.
+6. Prova a riprodurre il file **.mp3** che c'è dentro: è normale che la TV dica che non può riprodurlo.
+7. Aspetta i messaggi in basso: quando dicono che lo sblocco è completo (*Rooting complete*), togli la pennetta.
+8. Compare l'app **Homebrew Channel**. Se non la vedi, riavvia la TV
+   (e in **Generali** spegni **Accensione rapida+ / Quick Start+**).
+
+Se qualcosa non va, i dettagli e la risoluzione dei problemi sono nella pagina di
+[dejavuln-autoroot](https://github.com/throwaway96/dejavuln-autoroot) (in inglese).
+
+### A3. Aggiungi l'elenco fewade a Homebrew Channel
+
+Così fewade IPTV si installa e si aggiorna dalla TV col telecomando.
+
+1. Apri **Homebrew Channel** sulla TV.
+2. Vai in **Settings** (impostazioni, l'icona dell'ingranaggio).
+3. Scorri fino a **Repositories** e scegli **Add repository**.
+4. Scrivi questo indirizzo e conferma:
+   ```
+   https://raw.githubusercontent.com/oremic/fewade-feed/main/webos/apps.json
+   ```
+5. Torna all'elenco delle app: compare **fewade IPTV**. Aprila e premi **Install**.
+
+Quando esce una versione nuova, Homebrew Channel la mostra con **Update**. (L'app comunque si aggiorna
+anche da sola all'avvio, come nel metodo B.)
+
+## Metodo B: modalità sviluppatore LG (tutte le TV)
+
+Si installa da un computer nella stessa rete della TV, con un programma gratuito già pronto,
+**webOS Dev Manager**. Non servono comandi.
 
 Serve:
 - una TV LG con webOS (Smart TV LG dal 2014 in poi);
 - un PC Windows 10/11 o un Mac, **collegato alla stessa rete di casa** della TV;
 - un **account LG Developer** gratuito (serve solo per attivare la modalità sviluppatore).
 
-### 1. Crea l'account LG Developer (dal computer)
+### B1. Crea l'account LG Developer (dal computer)
 
 1. Vai su [webostv.developer.lge.com](https://webostv.developer.lge.com) e scegli **Sign In › Create Account**.
 2. Completa la registrazione e conferma l'email.
 
-### 2. Attiva la modalità sviluppatore (sulla TV)
+### B2. Attiva la modalità sviluppatore (sulla TV)
 
 1. Sulla TV apri **LG Content Store** (o *Apps*), cerca **Developer Mode** e installala.
 2. Apri **Developer Mode** e accedi con l'account appena creato.
@@ -36,7 +102,7 @@ La modalità sviluppatore dura **50 ore** (lo dice *Remain Session*). Si allunga
 con **EXTEND**; webOS Dev Manager la può allungare da solo quando è collegato alla TV.
 Se scade, l'app fewade sparisce dalla TV e va reinstallata.
 
-### 3. Scarica l'app e il programma (sul computer)
+### B3. Scarica l'app e il programma (sul computer)
 
 | Cosa | File |
 |---|---|
@@ -48,7 +114,7 @@ Installa webOS Dev Manager come un programma normale. Se Windows mostra **«Wind
 **Ulteriori informazioni › Esegui comunque**. Se il Mac dice che non può verificare lo sviluppatore:
 **Impostazioni di Sistema › Privacy e sicurezza › Apri comunque**.
 
-### 4. Collega la TV e installa
+### B4. Collega la TV e installa
 
 1. Apri **webOS Dev Manager** e scegli **Add Device** (aggiungi dispositivo).
 2. Scrivi:
@@ -72,7 +138,7 @@ ares-install -d tv fewade-iptv.ipk
 ares-launch -d tv it.fewade.iptv
 ```
 
-Sulle TV con **Homebrew Channel** (TV sbloccate) si può installare il file `.ipk` anche da lì, senza scadenza.
+Sulle TV con **Homebrew Channel** (TV sbloccate) conviene invece il metodo A, senza scadenza.
 
 ### Problemi frequenti
 

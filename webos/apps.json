@@ -1,0 +1,37 @@
+{
+ "paging": {
+  "page": 1,
+  "count": 1,
+  "maxPage": 1,
+  "itemsTotal": 1,
+  "prevUrl": null,
+  "nextUrl": null
+ },
+ "packages": [
+  {
+   "id": "it.fewade.iptv",
+   "title": "fewade IPTV",
+   "iconUri": "https://raw.githubusercontent.com/oremic/fewade-feed/main/webos/icon.png",
+   "manifest": {
+    "id": "it.fewade.iptv",
+    "version": "1.0.1",
+    "type": "web",
+    "title": "fewade IPTV",
+    "appDescription": "Canali italiani in chiaro con guida TV, la tua lista IPTV (Live, Film, Serie) e i canali dei decoder fewade di casa.",
+    "iconUri": "https://raw.githubusercontent.com/oremic/fewade-feed/main/webos/icon.png",
+    "sourceUrl": "https://github.com/oremic/fewade-feed",
+    "rootRequired": false,
+    "ipkUrl": "https://raw.githubusercontent.com/oremic/fewade-feed/main/webos/fewade-iptv.ipk",
+    "ipkHash": {
+     "sha256": "f2559749d4da59d1ed552fe2993615ec0f301c74984853323b55f3f37691eaef"
+    },
+    "ipkSize": 590610
+   },
+   "category": "multimedia",
+   "requirements": {
+    "webosRelease": ">=3.0"
+   },
+   "shortDescription": "IPTV: canali italiani, la tua lista e i decoder fewade"
+  }
+ ]
+}
