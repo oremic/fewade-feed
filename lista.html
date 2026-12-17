@@ -23,11 +23,11 @@
 	<button id="invia">Invia alla TV</button>
 	<div id="esito"></div>
 	<p class="dim">Il link viene cifrato qui sul telefono con una chiave che c'è solo nel codice QR della TV,
-	e passa da ntfy.sh già cifrato e senza essere conservato. Nessuno lo salva: resta solo nella TV.
+	e passa da ppng.io già cifrato e senza essere conservato. Nessuno lo salva: resta solo nella TV.
 	La pagina sulla TV (Impostazioni) deve restare aperta mentre invii.</p>
 </main>
 <script>
-// t = canale ntfy, k = chiave (base64url, una per volta): stanno dopo il # e non arrivano a nessun server
+// t = canale ppng.io, k = chiave (base64url, una per volta): stanno dopo il # e non arrivano a nessun server
 var p = {};
 location.hash.slice(1).split('&').forEach(function (x) { var i = x.indexOf('='); if (i > 0) p[x.slice(0, i)] = x.slice(i + 1); });
 var esito = document.getElementById('esito');
@@ -36,15 +36,23 @@ function daB64url(s) { var b = atob(s.replace(/-/g, '+').replace(/_/g, '/')), a 
 if (!p.t || !p.k) mostra('Apri questa pagina inquadrando il codice QR nelle Impostazioni dell\'app sulla TV.', false);
 document.getElementById('invia').onclick = function () {
 	var link = document.getElementById('link').value.trim();
+	// link della pagina GitHub (…/blob/…): lo trasforma nel file vero
+	link = link.replace(/^https:\/\/github\.com\/([^\/]+\/[^\/]+)\/blob\//, 'https://raw.githubusercontent.com/$1/');
 	if (!p.t || !p.k) return mostra('Manca il codice della TV: inquadra di nuovo il QR.', false);
 	if (!/^https?:\/\//.test(link)) return mostra('Il link deve iniziare con http:// o https://', false);
 	var chiave = daB64url(p.k), testo = new TextEncoder().encode(link);
 	if (testo.length > chiave.length) return mostra('Link troppo lungo (massimo ' + chiave.length + ' caratteri).', false);
 	var c = '';
 	for (var i = 0; i < testo.length; i++) c += String.fromCharCode(testo[i] ^ chiave[i]);
-	fetch('https://ntfy.sh/' + p.t, { method: 'POST', body: btoa(c), headers: { 'Cache': 'no' } })
-		.then(function (r) { if (!r.ok) throw r.status; mostra('Inviato: guarda la TV.', true); })
-		.catch(function (e) { mostra('Invio non riuscito (' + e + '). Riprova.', false); });
+	// ppng.io consegna solo se la TV è in ascolto: dopo 30 secondi senza risposta si lascia perdere
+	var ab = new AbortController(), timer = setTimeout(function () { ab.abort(); }, 30000);
+	mostra('Invio in corso…', true);
+	fetch('https://ppng.io/' + p.t, { method: 'POST', body: btoa(c), signal: ab.signal })
+		.then(function (r) { clearTimeout(timer); if (!r.ok) throw r.status; mostra('Inviato: guarda la TV.', true); })
+		.catch(function (e) {
+			clearTimeout(timer);
+			mostra(ab.signal.aborted ? 'La TV non risponde: tieni aperte le Impostazioni dell\'app sulla TV e riprova.' : 'Invio non riuscito (' + e + '). Riprova.', false);
+		});
 };
 </script>
 </body>
