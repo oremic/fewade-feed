@@ -33,6 +33,16 @@ echo "src/gz fewade https://raw.githubusercontent.com/oremic/fewade-feed/main/dm
 
 Cartelle: `dm820/`, `sh1/`, `dm800se/` — pacchetti `.ipk` e indice opkg (`Packages.gz`).
 
+## Lista di prova: canali italiani in chiaro
+
+Lista m3u con i canali italiani gratuiti (numerazione LCN), da mettere nelle app fewade
+(Apple TV, Samsung, LG, Fire TV) in Impostazioni → Link, oppure dal telefono con il QR.
+Premi il pulsante di copia a destra del link:
+
+```
+https://raw.githubusercontent.com/oremic/fewade-feed/main/tizen/canali-italia.m3u
+```
+
 ## App per Fire TV
 
 `fire/fewade-iptv.apk`: app IPTV per Fire TV Stick (Live/Film/Serie dal decoder di casa, canali italiani in chiaro nei Preferiti).
